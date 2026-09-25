@@ -26,6 +26,7 @@
         ../../modules/zfs-sanoid.nix
         ../../modules/zfs-scrub.nix
         ../../modules/fluufff-zfs.nix
+        ../../modules/fluufff-gdrive.nix
     ];
 
     # This option defines the first version of NixOS you have installed on this particular machine,
